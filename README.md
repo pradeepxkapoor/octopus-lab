@@ -85,4 +85,4 @@ After changing the body, run `geo.py` and then `shots.py` again.
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). MIT covers the code only: the images in `docs/images` have no licence yet, so please ask before using them. The textures and rocks in `assets` are CC0. See [CREDITS.md](CREDITS.md).
+The code, the images and the film are under the [MIT licence](LICENSE). The textures and rocks in `assets` are CC0. See [CREDITS.md](CREDITS.md).
